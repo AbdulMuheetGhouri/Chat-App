@@ -26,26 +26,6 @@ It allows users to create, edit, and delete chats in a modern, smooth, and respo
 - **Utilities:** Method-Override, Body-Parser, Nodemon
 
 ---
-
-## 📂 Folder Structure
-
-ChatApp
-├── models
-│ └── chat.js # Chat schema (Mongoose)
-│
-├── routes
-│ └── chatRoutes.js # All chat-related routes
-│
-├── views
-│ ├── chats.ejs # Main chat display
-│ ├── new.ejs # Create chat form
-│ └── edit.ejs # Edit chat form
-│
-├── public # (optional) Static assets folder
-│
-├── app.js # Main Express server file
-├── package.json # Dependencies and scripts
-└── README.md # Documentation
 ## 👨‍💻 Author
 
 - **Abdul Muheet Ghouri**
