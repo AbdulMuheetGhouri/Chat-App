@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New Chat</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 20px;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #d9e4f5, #f9f9f9);
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #333;
+    }
+
+    h1 {
+      font-weight: 600;
+      text-transform: uppercase;
+      margin-bottom: 25px;
+      letter-spacing: 1px;
+      color: #2c3e50;
+      text-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    form {
+      width: 90%;
+      max-width: 600px;
+      background: rgba(255, 255, 255, 0.8);
+      backdrop-filter: blur(8px);
+      padding: 30px 0px ;
+      border-radius: 14px;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    input, textarea {
+      width: 80%;
+      padding: 15px;
+      border-radius: 10px;
+      border: none;
+      outline: none;
+      font-size: 15px;
+      background: #fff;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05) inset;
+    }
+
+    textarea {
+      resize: none;
+      min-height: 100px;
+    }
+
+    button {
+      background: linear-gradient(135deg, #6dd5ed, #2193b0);
+      color: #fff;
+      border: none;
+      padding: 12px;
+      font-size: 16px;
+      font-weight: 600;
+      border-radius: 10px;
+      width: 50%;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    }
+
+    button:hover {
+      background: linear-gradient(135deg, #2193b0, #6dd5ed);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    }
+  </style>
+</head>
+<body>
+
+  <h1>➕ Create New Chat</h1>
+  
+  <form method="post" action="/chats">
+    <input type="text" name="from" placeholder="👤 Sender name" required>
+    <input type="text" name="to" placeholder="📩 Receiver name" required>
+    <textarea name="message" placeholder="💬 Type your message here..." required></textarea>
+    <button>Send</button>
+  </form>
+
+</body>
+</html>
